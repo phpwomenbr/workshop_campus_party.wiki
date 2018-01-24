@@ -43,7 +43,8 @@
     * .env
 
 ### TODO
-[ ] Fazer o template Bootstrap
-[ ] Criar os schemas MySQL
-[ ] Criar um servidor
-[ ] Instalação PHP
+ 
+ [] Fazer o template Bootstrap
+ [] Criar os schemas MySQL
+ [] Criar um servidor
+ [] Instalação PHP
